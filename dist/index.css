@@ -1,0 +1,305 @@
+nav {
+  background-image: url("/images/Layer 43@1,5x.png");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  width: 1518px;
+  height: 800px;
+  padding: 48px 120px;
+}
+nav .center-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+}
+nav .tip-text {
+  margin-top: 353px;
+}
+nav .tip-text input {
+  width: 40px;
+  height: 2px;
+  border-radius: 2px;
+  border: none;
+  background-color: #FFFFFF;
+}
+nav .tip-text p {
+  font-weight: 700;
+  font-size: 80px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  color: #FFFFFF;
+}
+
+header {
+  padding: 104px 120px;
+  display: flex;
+  align-items: start;
+  justify-content: space-between;
+  gap: 60px;
+}
+header .left-head h3 {
+  font-weight: 700;
+  font-size: 48px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  color: #000000;
+}
+header .left-head h3 span {
+  color: #0075ff;
+}
+header .right-head h5 {
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  color: #0075ff;
+}
+header .right-head p {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  color: #3e3e3e;
+}
+header .right-head p span {
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  color: #3e3e3e;
+}
+
+.card {
+  padding: 56px 120px;
+}
+.card .blog p {
+  text-align: center;
+  font-weight: 700;
+  font-size: 48px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  color: #000000;
+}
+.card .blog p span {
+  position: relative;
+  top: -40px;
+}
+.card .cards .imgs {
+  margin-top: 40px;
+}
+.card .cards .imgs .two-img {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+}
+.card .cards .imgs p {
+  margin-top: 24px;
+  margin-left: 130px;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  color: #3e3e3e;
+}
+.card .cards .imgs p span {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  color: #0075ff;
+}
+.card button {
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  color: #0075ff;
+  margin-top: 32px;
+  padding: 21px 46px;
+  border: 2px solid #0075ff;
+  background-color: #ffffff;
+  border-radius: 8px;
+  margin-left: 550px;
+}
+
+.contact .blog1 p {
+  text-align: center;
+  font-weight: 700;
+  font-size: 48px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  color: #000000;
+}
+.contact .blog1 p span {
+  position: relative;
+  top: -40px;
+}
+.contact .three {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 111px;
+}
+.contact .three .emails {
+  text-align: center;
+}
+.contact .three .emails h4 {
+  margin-top: 32px;
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  color: #0075ff;
+}
+.contact .three .emails span {
+  margin-top: 4px;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  color: #9fadc2;
+}
+.contact .three .emails p {
+  margin-top: 4px;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  color: #3e3e3e;
+}
+
+section .blog1 {
+  margin-top: 104px;
+}
+section .blog1 p {
+  text-align: center;
+  font-weight: 700;
+  font-size: 48px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  color: #000000;
+}
+section .blog1 p span {
+  position: relative;
+  top: -40px;
+}
+section .contactss {
+  display: flex;
+  align-items: center;
+  justify-content: start;
+  gap: 318px;
+  padding: 69px 170px;
+}
+section .contactss .phones {
+  position: relative;
+  top: -120px;
+  display: flex;
+  align-items: start;
+  justify-content: start;
+  gap: 111px;
+}
+section .contactss .phones .phone h5 {
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  color: #9fadc2;
+}
+section .contactss .phones .phone p {
+  margin-top: 8px;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  color: #3e3e3e;
+}
+section .contactss .phones .address h5 {
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  color: #9fadc2;
+}
+section .contactss .phones .address p {
+  margin-top: 8px;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  color: #3e3e3e;
+}
+section .contactss .conslutation {
+  margin-top: -10px;
+}
+section .contactss .conslutation .maseg input {
+  width: 411px;
+  height: 48px;
+  border-radius: 8px;
+  border: none;
+  background-color: #f6f8ff;
+  padding: 14px 17px;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  color: #8f99a8;
+  outline: none;
+}
+section .contactss .conslutation .maseg .massegess textarea {
+  outline: none;
+  width: 411px;
+  height: 144px;
+  border-radius: 8px;
+  border: none;
+  background-color: #f6f8ff;
+  padding: 14px 17px;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  color: #8f99a8;
+}
+section .contactss .conslutation .maseg button {
+  width: 411px;
+  height: 56px;
+  border-radius: 8px;
+  margin-top: 32px;
+  padding: 21px 104px;
+  border: none;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 140%;
+  letter-spacing: 0;
+  color: #ffffff;
+  background: #005ecc;
+  box-shadow: 0px 13px 27px 0px rgba(0, 83, 181, 0.4588235294);
+}
+
+footer {
+  background-image: url("/images/image 1 (4).png");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  width: 1518px;
+  height: 359px;
+}
+footer .miami {
+  margin-top: 247px;
+  position: relative;
+  left: 680px;
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  width: 100%;
+  font-family: "Roboto", sans-serif;
+}
+
+/*# sourceMappingURL=index.css.map */

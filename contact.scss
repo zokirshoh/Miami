@@ -1,0 +1,30 @@
+.contact {
+  .blog1 {
+    p {
+      text-align: center;
+      @include font(700, 48px, 0%, #000000);
+      span {
+        position: relative;
+        top: -40px;
+      }
+    }
+  }
+  .three {
+    @include flex(center, center, 111px);
+    .emails {
+        text-align: center;
+      h4 {
+        margin-top: 32px;
+        @include font(700, 24px, 0%, #0075ff);
+      }
+      span {
+        margin-top: 4px;
+        @include font(400, 14px, 0%, #9fadc2);
+      }
+      p {
+        margin-top: 4px;
+        @include font(400, 16px, 0%, #3e3e3e);
+      }
+    }
+  }
+}

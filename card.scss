@@ -1,0 +1,38 @@
+.card {
+  padding: 56px 120px;
+  .blog {
+    p {
+      text-align: center;
+      @include font(700, 48px, 0%, #000000);
+      span {
+        position: relative;
+        top: -40px;
+      }
+    }
+  }
+  .cards {
+    .imgs {
+      margin-top: 40px;
+      .two-img {
+        @include flex(center, center, 24px);
+      }
+      p {
+        margin-top: 24px;
+        margin-left: 130px;
+        @include font(700, 16px, 0%, #3e3e3e);
+        span {
+          @include font(400, 16px, 0%, #0075ff);
+        }
+      }
+    }
+  }
+  button {
+    @include font(700, 16px, 0%, #0075ff);
+    margin-top: 32px;
+    padding: 21px 46px;
+    border: 2px solid #0075ff;
+    background-color: #ffffff;
+    border-radius: 8px;
+    margin-left: 550px;
+  }
+}

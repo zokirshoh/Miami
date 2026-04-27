@@ -1,0 +1,25 @@
+nav {
+  background-image: url("/images/Layer\ 43@1\,5x.png");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  width: 1518px;
+  height: 800px;
+  padding: 48px 120px;
+  .center-nav {
+    @include flex(center, space-between, 50px);
+  }
+  .tip-text {
+    margin-top: 353px;
+    input {
+      width: 40px;
+      height: 2px;
+      border-radius: 2px;
+      border: none;
+      background-color: #FFFFFF;
+    }
+    p{
+        @include font(700, 80px, 0%, #FFFFFF);
+    }
+  }
+}

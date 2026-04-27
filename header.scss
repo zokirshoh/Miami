@@ -1,0 +1,23 @@
+header {
+  padding: 104px 120px;
+  @include flex(start, space-between, 60px);
+  .left-head {
+    h3 {
+      @include font(700, 48px, 0%, #000000);
+      span {
+        color: #0075ff;
+      }
+    }
+  }
+  .right-head {
+    h5 {
+      @include font(700, 24px, 0%, #0075ff);
+    }
+    p {
+      @include font(400, 16px, 0%, #3e3e3e);
+      span {
+        @include font(700, 16px, 0%, #3e3e3e);
+      }
+    }
+  }
+}
